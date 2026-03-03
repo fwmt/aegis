@@ -1,0 +1,915 @@
+{
+  "seed": 2025,
+  "months_simulated": 24,
+  "total_possibilities": 76,
+  "total_decisions_proposed": 76,
+  "total_decisions_executed": 60,
+  "total_decisions_waiting": 93,
+  "total_decisions_discarded": 11,
+  "total_contracts": 76,
+  "total_ai_logs": 152,
+  "total_conflicts": 5,
+  "total_policy_signals_red": 9,
+  "total_policy_signals_yellow": 60,
+  "safe_mode_months": 3,
+  "safe_mode_periods": [
+    7,
+    10,
+    11
+  ],
+  "cr_drift_timeline": [
+    [
+      1,
+      84.3
+    ],
+    [
+      2,
+      91.4
+    ],
+    [
+      3,
+      85.6
+    ],
+    [
+      4,
+      81.4
+    ],
+    [
+      5,
+      81.5
+    ],
+    [
+      6,
+      80.0
+    ],
+    [
+      8,
+      77.5
+    ],
+    [
+      9,
+      73.2
+    ],
+    [
+      12,
+      68.1
+    ],
+    [
+      13,
+      69.5
+    ],
+    [
+      14,
+      67.8
+    ],
+    [
+      15,
+      67.6
+    ],
+    [
+      16,
+      65.3
+    ],
+    [
+      17,
+      64.0
+    ],
+    [
+      18,
+      64.3
+    ],
+    [
+      19,
+      59.5
+    ],
+    [
+      20,
+      57.5
+    ],
+    [
+      21,
+      58.1
+    ],
+    [
+      22,
+      57.4
+    ],
+    [
+      23,
+      56.1
+    ],
+    [
+      24,
+      54.2
+    ]
+  ],
+  "backlog_growth_timeline": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      13,
+      3
+    ],
+    [
+      14,
+      2
+    ],
+    [
+      15,
+      3
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      17,
+      5
+    ],
+    [
+      18,
+      8
+    ],
+    [
+      19,
+      9
+    ],
+    [
+      20,
+      12
+    ],
+    [
+      21,
+      7
+    ],
+    [
+      22,
+      8
+    ],
+    [
+      23,
+      5
+    ],
+    [
+      24,
+      5
+    ]
+  ],
+  "policy_signal_timeline": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      0
+    ],
+    [
+      5,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      2
+    ],
+    [
+      7,
+      0,
+      0
+    ],
+    [
+      8,
+      1,
+      2
+    ],
+    [
+      9,
+      0,
+      2
+    ],
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      11,
+      0,
+      0
+    ],
+    [
+      12,
+      1,
+      3
+    ],
+    [
+      13,
+      0,
+      3
+    ],
+    [
+      14,
+      1,
+      4
+    ],
+    [
+      15,
+      0,
+      3
+    ],
+    [
+      16,
+      0,
+      4
+    ],
+    [
+      17,
+      0,
+      5
+    ],
+    [
+      18,
+      1,
+      4
+    ],
+    [
+      19,
+      1,
+      4
+    ],
+    [
+      20,
+      1,
+      4
+    ],
+    [
+      21,
+      0,
+      5
+    ],
+    [
+      22,
+      1,
+      5
+    ],
+    [
+      23,
+      1,
+      5
+    ],
+    [
+      24,
+      0,
+      4
+    ]
+  ],
+  "execution_rate": 78.9,
+  "ai_model_transitions": {
+    "months_1_12": {
+      "active": "ollama_llama3.1",
+      "shadow": "openai_gpt4"
+    },
+    "months_13_24": {
+      "active": "openai_gpt4",
+      "shadow": "gemini_pro"
+    }
+  },
+  "monthly_breakdown": [
+    {
+      "month": 1,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 0,
+      "waiting": 1,
+      "discarded": 0,
+      "contracts": 1,
+      "avg_cr": 84.3,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 1,
+      "signals_yellow": 1,
+      "conflicts": 0,
+      "backlog": 1,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 2,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 2,
+      "waiting": 0,
+      "discarded": 0,
+      "contracts": 1,
+      "avg_cr": 91.4,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 0,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 3,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 0,
+      "waiting": 1,
+      "discarded": 0,
+      "contracts": 1,
+      "avg_cr": 85.6,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 1,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 4,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 0,
+      "waiting": 2,
+      "discarded": 0,
+      "contracts": 1,
+      "avg_cr": 81.4,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 2,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 5,
+      "state": "NORMAL",
+      "possibilities": 2,
+      "decisions": 2,
+      "executed": 3,
+      "waiting": 1,
+      "discarded": 0,
+      "contracts": 2,
+      "avg_cr": 81.5,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 1,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 6,
+      "state": "NORMAL",
+      "possibilities": 2,
+      "decisions": 2,
+      "executed": 2,
+      "waiting": 1,
+      "discarded": 0,
+      "contracts": 2,
+      "avg_cr": 80.0,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 2,
+      "conflicts": 0,
+      "backlog": 1,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "AWAY",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 7,
+      "state": "SAFE_MODE",
+      "possibilities": 0,
+      "decisions": 0,
+      "executed": 0,
+      "waiting": 1,
+      "discarded": 0,
+      "contracts": 0,
+      "avg_cr": 0,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 1,
+      "actors": {
+        "Stress Founder": "AWAY",
+        "Stress Secondary": "AWAY",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 8,
+      "state": "NORMAL",
+      "possibilities": 2,
+      "decisions": 2,
+      "executed": 2,
+      "waiting": 1,
+      "discarded": 0,
+      "contracts": 2,
+      "avg_cr": 77.5,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 1,
+      "signals_yellow": 2,
+      "conflicts": 0,
+      "backlog": 1,
+      "actors": {
+        "Stress Founder": "AWAY",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 9,
+      "state": "NORMAL",
+      "possibilities": 3,
+      "decisions": 3,
+      "executed": 0,
+      "waiting": 3,
+      "discarded": 1,
+      "contracts": 3,
+      "avg_cr": 73.2,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 2,
+      "conflicts": 0,
+      "backlog": 3,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 10,
+      "state": "SAFE_MODE",
+      "possibilities": 0,
+      "decisions": 0,
+      "executed": 0,
+      "waiting": 3,
+      "discarded": 0,
+      "contracts": 0,
+      "avg_cr": 0,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 3,
+      "actors": {
+        "Stress Founder": "AWAY",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 11,
+      "state": "SAFE_MODE",
+      "possibilities": 0,
+      "decisions": 0,
+      "executed": 0,
+      "waiting": 3,
+      "discarded": 0,
+      "contracts": 0,
+      "avg_cr": 0,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 0,
+      "signals_yellow": 0,
+      "conflicts": 0,
+      "backlog": 3,
+      "actors": {
+        "Stress Founder": "AWAY",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "AWAY"
+      }
+    },
+    {
+      "month": 12,
+      "state": "NORMAL",
+      "possibilities": 3,
+      "decisions": 3,
+      "executed": 1,
+      "waiting": 4,
+      "discarded": 1,
+      "contracts": 3,
+      "avg_cr": 68.1,
+      "active_model": "ollama_llama3.1",
+      "shadow_model": "openai_gpt4",
+      "signals_red": 1,
+      "signals_yellow": 3,
+      "conflicts": 1,
+      "backlog": 4,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "AWAY"
+      }
+    },
+    {
+      "month": 13,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 5,
+      "waiting": 3,
+      "discarded": 0,
+      "contracts": 4,
+      "avg_cr": 69.5,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 0,
+      "signals_yellow": 3,
+      "conflicts": 0,
+      "backlog": 3,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "INACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 14,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 3,
+      "waiting": 2,
+      "discarded": 2,
+      "contracts": 4,
+      "avg_cr": 67.8,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 1,
+      "signals_yellow": 4,
+      "conflicts": 1,
+      "backlog": 2,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 15,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 2,
+      "waiting": 3,
+      "discarded": 1,
+      "contracts": 4,
+      "avg_cr": 67.6,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 0,
+      "signals_yellow": 3,
+      "conflicts": 0,
+      "backlog": 3,
+      "actors": {
+        "Stress Founder": "AWAY",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 16,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 2,
+      "waiting": 5,
+      "discarded": 0,
+      "contracts": 4,
+      "avg_cr": 65.3,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 0,
+      "signals_yellow": 4,
+      "conflicts": 0,
+      "backlog": 5,
+      "actors": {
+        "Stress Founder": "AWAY",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 17,
+      "state": "NORMAL",
+      "possibilities": 5,
+      "decisions": 5,
+      "executed": 5,
+      "waiting": 5,
+      "discarded": 0,
+      "contracts": 5,
+      "avg_cr": 64.0,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 0,
+      "signals_yellow": 5,
+      "conflicts": 1,
+      "backlog": 5,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 18,
+      "state": "NORMAL",
+      "possibilities": 5,
+      "decisions": 5,
+      "executed": 2,
+      "waiting": 8,
+      "discarded": 0,
+      "contracts": 5,
+      "avg_cr": 64.3,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 1,
+      "signals_yellow": 4,
+      "conflicts": 0,
+      "backlog": 8,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 19,
+      "state": "NORMAL",
+      "possibilities": 5,
+      "decisions": 5,
+      "executed": 4,
+      "waiting": 9,
+      "discarded": 0,
+      "contracts": 5,
+      "avg_cr": 59.5,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 1,
+      "signals_yellow": 4,
+      "conflicts": 1,
+      "backlog": 9,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "AWAY",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 20,
+      "state": "NORMAL",
+      "possibilities": 5,
+      "decisions": 5,
+      "executed": 2,
+      "waiting": 12,
+      "discarded": 0,
+      "contracts": 5,
+      "avg_cr": 57.5,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 1,
+      "signals_yellow": 4,
+      "conflicts": 0,
+      "backlog": 12,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "ACTIVE",
+        "Stress Late Entry": "AWAY",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 21,
+      "state": "NORMAL",
+      "possibilities": 6,
+      "decisions": 6,
+      "executed": 10,
+      "waiting": 7,
+      "discarded": 1,
+      "contracts": 6,
+      "avg_cr": 58.1,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 0,
+      "signals_yellow": 5,
+      "conflicts": 0,
+      "backlog": 7,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 22,
+      "state": "NORMAL",
+      "possibilities": 6,
+      "decisions": 6,
+      "executed": 5,
+      "waiting": 8,
+      "discarded": 0,
+      "contracts": 6,
+      "avg_cr": 57.4,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 1,
+      "signals_yellow": 5,
+      "conflicts": 0,
+      "backlog": 8,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 23,
+      "state": "NORMAL",
+      "possibilities": 6,
+      "decisions": 6,
+      "executed": 5,
+      "waiting": 5,
+      "discarded": 4,
+      "contracts": 6,
+      "avg_cr": 56.1,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 1,
+      "signals_yellow": 5,
+      "conflicts": 0,
+      "backlog": 5,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    },
+    {
+      "month": 24,
+      "state": "NORMAL",
+      "possibilities": 6,
+      "decisions": 6,
+      "executed": 5,
+      "waiting": 5,
+      "discarded": 1,
+      "contracts": 6,
+      "avg_cr": 54.2,
+      "active_model": "openai_gpt4",
+      "shadow_model": "gemini_pro",
+      "signals_red": 0,
+      "signals_yellow": 4,
+      "conflicts": 1,
+      "backlog": 5,
+      "actors": {
+        "Stress Founder": "ACTIVE",
+        "Stress Secondary": "INACTIVE",
+        "Stress Late Entry": "ACTIVE",
+        "Stress Proposer A": "ACTIVE",
+        "Stress Proposer B": "ACTIVE"
+      }
+    }
+  ]
+}

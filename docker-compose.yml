@@ -1,0 +1,54 @@
+services:
+  db:
+    image: postgres:16
+    container_name: aegis-os-db
+    environment:
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=aegis_dev
+      - POSTGRES_USER=postgres
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U postgres" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  aegis-api:
+    build: .
+    container_name: aegis-os-api
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - .:/app
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql+psycopg2://postgres:postgres@db:5432/aegis_dev
+      - AEGIS_ENV=dev
+      - LMSTUDIO_HOST=http://host.docker.internal:1234/v1
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+  aegis-frontend:
+    image: node:20-slim
+    container_name: aegis-os-frontend
+    working_dir: /app/frontend-v2
+    volumes:
+      - .:/app
+      - node_modules_v2:/app/frontend-v2/node_modules
+    ports:
+      - "3000:3000"
+    # Install dependencies on the first run inside the container
+    command: sh -c "if [ ! -f node_modules/.bin/next ]; then npm install; fi && npm run dev"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+
+volumes:
+  postgres_data:
+  node_modules_v2:

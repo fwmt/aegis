@@ -1,0 +1,245 @@
+{
+  "seed": 42,
+  "months_simulated": 12,
+  "total_possibilities": 30,
+  "total_decisions_proposed": 30,
+  "total_decisions_executed": 15,
+  "total_decisions_waiting": 0,
+  "total_contracts": 30,
+  "total_ai_logs": 30,
+  "safe_mode_months": 0,
+  "safe_mode_periods": [],
+  "cr_drift_timeline": [
+    [
+      1,
+      85.6
+    ],
+    [
+      2,
+      80.1
+    ],
+    [
+      3,
+      80.8
+    ],
+    [
+      4,
+      79.3
+    ],
+    [
+      5,
+      80.3
+    ],
+    [
+      6,
+      74.2
+    ],
+    [
+      7,
+      74.9
+    ],
+    [
+      8,
+      75.5
+    ],
+    [
+      9,
+      72.4
+    ],
+    [
+      10,
+      71.1
+    ],
+    [
+      11,
+      69.6
+    ],
+    [
+      12,
+      65.8
+    ]
+  ],
+  "execution_rate": 50.0,
+  "monthly_breakdown": [
+    {
+      "month": 1,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 0,
+      "waiting": 0,
+      "contracts": 1,
+      "avg_cr": 85.6,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "INACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 2,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 1,
+      "waiting": 0,
+      "contracts": 1,
+      "avg_cr": 80.1,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "INACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 3,
+      "state": "NORMAL",
+      "possibilities": 1,
+      "decisions": 1,
+      "executed": 1,
+      "waiting": 0,
+      "contracts": 1,
+      "avg_cr": 80.8,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 4,
+      "state": "NORMAL",
+      "possibilities": 2,
+      "decisions": 2,
+      "executed": 2,
+      "waiting": 0,
+      "contracts": 2,
+      "avg_cr": 79.3,
+      "actors": {
+        "Sim Founder": "AWAY",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 5,
+      "state": "NORMAL",
+      "possibilities": 2,
+      "decisions": 2,
+      "executed": 0,
+      "waiting": 0,
+      "contracts": 2,
+      "avg_cr": 80.3,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 6,
+      "state": "NORMAL",
+      "possibilities": 2,
+      "decisions": 2,
+      "executed": 1,
+      "waiting": 0,
+      "contracts": 2,
+      "avg_cr": 74.2,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 7,
+      "state": "NORMAL",
+      "possibilities": 3,
+      "decisions": 3,
+      "executed": 2,
+      "waiting": 0,
+      "contracts": 3,
+      "avg_cr": 74.9,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "AWAY",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 8,
+      "state": "NORMAL",
+      "possibilities": 3,
+      "decisions": 3,
+      "executed": 1,
+      "waiting": 0,
+      "contracts": 3,
+      "avg_cr": 75.5,
+      "actors": {
+        "Sim Founder": "AWAY",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 9,
+      "state": "NORMAL",
+      "possibilities": 3,
+      "decisions": 3,
+      "executed": 1,
+      "waiting": 0,
+      "contracts": 3,
+      "avg_cr": 72.4,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 10,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 1,
+      "waiting": 0,
+      "contracts": 4,
+      "avg_cr": 71.1,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "ACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 11,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 2,
+      "waiting": 0,
+      "contracts": 4,
+      "avg_cr": 69.6,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "INACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    },
+    {
+      "month": 12,
+      "state": "NORMAL",
+      "possibilities": 4,
+      "decisions": 4,
+      "executed": 3,
+      "waiting": 0,
+      "contracts": 4,
+      "avg_cr": 65.8,
+      "actors": {
+        "Sim Founder": "ACTIVE",
+        "Sim Secondary Decisor": "INACTIVE",
+        "Sim Proposer": "ACTIVE"
+      }
+    }
+  ]
+}
